@@ -1,0 +1,13 @@
+=== E-commerce Sales Summary ===
+
+Average Profit per Order: 1828.75
+Best Month: 1.0/2025.0 with Sales = 6220.0
+Products contributing >20% of sales:
+- Headphones
+- Keyboard
+
+Top Products by Return Rate:
+Headphones: 41.67%
+Keyboard: 25.00%
+Laptop: 0.00%
+Mobile: 0.00%
